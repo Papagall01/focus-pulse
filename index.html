@@ -499,6 +499,17 @@
       font-size: 0.82rem;
       padding: 0 1.25rem 2.5rem;
     }
+    .footer-cta {
+      margin: 0.6rem 0 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .footer-cta a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .footer-cta a:hover { text-decoration: underline; }
     kbd {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.78em;
@@ -648,6 +659,12 @@
 
   <footer>
     <span data-i18n="footerTip">Shortcuts:</span> <kbd>Space</kbd> <span data-i18n="scStart">Start/Pause</span> · <kbd>R</kbd> <span data-i18n="scReset">Reset</span> · <kbd>M</kbd> <span data-i18n="scMute">Mute</span> · <span data-i18n="footerLocal">Saved locally in your browser.</span>
+    <p class="footer-cta">
+      <span data-i18n="footerPromo">Studying or coding?</span>
+      <a href="https://papagall01.github.io/cs-cheatsheets/" target="_blank" rel="noopener noreferrer" data-i18n="footerHubLink">Free CS Hub (guides &amp; tools)</a>
+      ·
+      <a href="https://pablomober.gumroad.com/l/wamgtl" target="_blank" rel="noopener noreferrer" data-i18n="footerBundleLink">Complete CS Bundle ($19)</a>
+    </p>
   </footer>
 
   <script>
@@ -695,7 +712,10 @@
           scStart: 'Start/Pause',
           scReset: 'Reset',
           scMute: 'Mute',
-          footerLocal: 'Saved locally in your browser.'
+          footerLocal: 'Saved locally in your browser.',
+          footerPromo: 'Studying or coding?',
+          footerHubLink: 'Free CS Hub (guides & tools)',
+          footerBundleLink: 'Complete CS Bundle ($19)'
         },
         es: {
           settings: 'Ajustes',
@@ -736,7 +756,10 @@
           scStart: 'Iniciar/Pausar',
           scReset: 'Reiniciar',
           scMute: 'Silenciar',
-          footerLocal: 'Guardado localmente en tu navegador.'
+          footerLocal: 'Guardado localmente en tu navegador.',
+          footerPromo: '¿Estudiando o programando?',
+          footerHubLink: 'CS Hub Gratis (guías y herramientas)',
+          footerBundleLink: 'Bundle Completo CS ($19)'
         }
       };
 
